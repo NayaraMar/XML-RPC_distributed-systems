@@ -69,7 +69,7 @@ Novo telefone: 9999-2222
 Contato atualizado!
 ```
 
-# 🇺🇸 README in English
+# README in English
 
 This project implements a simple contact management system using **XML-RPC** in Python. It includes:
 
@@ -139,5 +139,11 @@ New name: ccc
 New phone: 5555-9999
 Contact updated!
 ```
+
+## Colaboradores
+| Nome | Perfil |
+|------|--------|
+| ![Avatar](https://github.com/nayaraMar.png?size=80) <br> **nayaraMar** | https://github.com/nayaraMar |
+| ![Avatar](https://github.com/juliadinizvld.png?size=80) <br> **juliadinizvld** | https://github.com/juliadinizvld |
 
 
